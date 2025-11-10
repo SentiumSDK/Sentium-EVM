@@ -1,0 +1,43 @@
+[package]
+name = "sentium-evm"
+version = "0.1.0"
+edition = "2021"
+authors = ["Sentium Team"]
+description = "Quantum-resistant EVM compatibility layer for Sentium"
+license = "Apache-2.0 OR MIT"
+repository = "https://github.com/sentium/sentium-evm"
+
+[dependencies]
+# EVM implementation
+revm = "3.5"  # Rust EVM implementation
+ethers = "2.0"  # Ethereum types and utilities
+
+# Quantum cryptography
+pqcrypto-dilithium = "0.5"
+pqcrypto-kyber = "0.8"
+pqcrypto-traits = "0.3"
+sha3 = "0.10"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rlp = "0.5"  # Ethereum RLP encoding
+
+# Additional crypto
+sha2 = "0.10"
+ripemd = "0.1"
+
+# Async runtime
+tokio = { version = "1.35", features = ["full"] }
+
+# Error handling
+thiserror = "1.0"
+anyhow = "1.0"
+
+# Logging
+tracing = "0.1"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[workspace]
