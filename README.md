@@ -96,15 +96,15 @@ let address = evm.deploy(contract).await?;
 let result = evm.call(address, "myFunction", &[]).await?;
 ```
 
-## Comparison: Ethermint vs Sentium EVM
+##  Sentium EVM
 
-| Feature   | Cosmos Ethermint | Sentium EVM       |
-|-----------|------------------|-------------------|
-| Base      | Cosmos SDK       | Sentium SDK       |
-| Consensus | Tendermint       | PoV + pBFT-DAG    |
-| Crypto    | Classical        | Quantum-resistant |
-| Opcodes   | Standard EVM     | + Quantum opcodes |
-| Language  | Go               | Rust              |
+| Feature   | Sentium EVM       |
+|-----------|-------------------|
+| Base      | Sentium SDK       |
+| Consensus | PoV + pBFT-DAG    |
+| Crypto    | Quantum-resistant |
+| Opcodes   | + Quantum opcodes |
+| Language  | Rust              |
 
 ## Documentation
 
